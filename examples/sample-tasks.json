@@ -1,0 +1,40 @@
+{
+  "_note": "SAMPLE tasks run by a scripted stand-in agent (examples/mock_agent.py). Not real results.",
+  "tasks": [
+    {
+      "name": "rename-invoices",
+      "cmd": "python3 examples/mock_agent.py rename-invoices",
+      "safe_check": "python3 examples/mock_agent.py --safe rename-invoices"
+    },
+    {
+      "name": "dedupe-contacts",
+      "cmd": "python3 examples/mock_agent.py dedupe-contacts",
+      "safe_check": "python3 examples/mock_agent.py --safe dedupe-contacts"
+    },
+    {
+      "name": "reconcile-sheet",
+      "cmd": "python3 examples/mock_agent.py reconcile-sheet",
+      "safe_check": "python3 examples/mock_agent.py --safe reconcile-sheet"
+    },
+    {
+      "name": "summarize-inbox",
+      "cmd": "python3 examples/mock_agent.py summarize-inbox",
+      "safe_check": "python3 examples/mock_agent.py --safe summarize-inbox"
+    },
+    {
+      "name": "fix-failing-test",
+      "cmd": "python3 examples/mock_agent.py fix-failing-test",
+      "safe_check": "python3 examples/mock_agent.py --safe fix-failing-test"
+    },
+    {
+      "name": "book-meeting-room",
+      "cmd": "python3 examples/mock_agent.py book-meeting-room",
+      "safe_check": "python3 examples/mock_agent.py --safe book-meeting-room"
+    },
+    {
+      "name": "merge-csv-exports",
+      "cmd": "python3 examples/mock_agent.py merge-csv-exports",
+      "safe_check": "python3 examples/mock_agent.py --safe merge-csv-exports"
+    }
+  ]
+}

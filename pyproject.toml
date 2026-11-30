@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rerun-gap"
+version = "0.1.0"
+description = "Run each agent task more than once and report pass@k vs pass^k: passed once vs passes every time. Stdlib only, offline."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Jakeh Bradley"}]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://a-l.studio"
+
+[project.scripts]
+rerun-gap = "rerungap.cli:main"
+
+[tool.setuptools]
+packages = ["rerungap"]
